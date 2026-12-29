@@ -23,7 +23,7 @@
     "node-fetch": "^3.3.2",
     "pug": "^2.0.4",
     "serialize-javascript": "2.1.1",
-    "trim-newlines": "4.0.0",
+    "trim-newlines": "4.0.1",
     "ws": "6.2.1"
   },
   "devDependencies": {
